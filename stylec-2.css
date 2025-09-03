@@ -1,0 +1,36 @@
+body {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    line-height: 1.8;
+    background-color: #878a8d;
+    color: #222;
+}
+
+h1 {
+    text-align: center;
+    background-color: rgb(13, 26, 209);
+    border-radius: 13px;
+    color: aliceblue;
+    border: 3px double white;
+    padding: 12px;
+    margin-bottom: 25px;
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 28px;
+}
+
+h2 {
+    background-color: gray;
+    display: inline-block;
+    margin: 12px 0;
+    padding: 8px 15px;
+    color: aliceblue;
+    border-radius: 10px;
+    border: 2px double white;
+    font-size: 22px;
+}
+
+strong {
+    color: rgb(16, 116, 203);
+    padding: 4px;
+    font-weight: bold;
+    font-size: 18px;
+}

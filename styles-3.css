@@ -1,0 +1,108 @@
+nav{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #2c3e50;
+      padding: 15px 30px;
+    }
+    nav .logo {
+      color: #f7f6f8;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav ul li a {
+      color: #07f773;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .quran {
+      background: url('s.jpg') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .quran h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+    .quran p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+    .quran a {
+      background: #e67503;
+      padding: 10px 20px;
+      color: rgb(5, 5, 5);
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .courses {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .course {
+      background: #4e95a7;
+      padding: 20px;
+      color: #f6f5f4;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border: dotted;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    #about p {
+    color: #f5f8f8;
+    line-height: 1.6;
+    background-color: #3797af; 
+    border-radius: 8px;
+    
+}
+#about a{
+    background-color: #2c3e50;
+    text-decoration: none; /* Remove underline from the link */
+}
+#admission p{
+    background-color: #3797af;
+    color: #f6f5f4;
+    margin: 2px;
+    padding: 5px;
+    border: double;
+}
+#admission a{
+    background-color: #2c3e50;
+    color: #f5f8f8;
+    padding: 7px;
+}
